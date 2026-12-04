@@ -1,0 +1,19 @@
+Nose & sinuses: a TNM still under construction 🔬
+Part 2A of 7 in our series on Head & Neck staging.
+
+Before TNM, surgeons staged the maxillary sinus by its anatomy: in 1933 Öhngren drew a line from the medial canthus to the angle of the mandible — tumours above and behind it did worse. In 1970 Lederman proposed one T for the whole naso-maxillary region.
+
+1️⃣ 1997 (AJCC 5th): only the maxillary and ethmoid sinuses had a T category; the nasal cavity had none, and sphenoid and frontal primaries were "so rare as not to warrant staging".
+2️⃣ 2002 (6th): the naso-ethmoidal complex (2 regions, 6 subsites); T4a/T4b; for the maxillary sinus, skin of cheek, infratemporal fossa and pterygoid plates moved from T3 to T4a.
+3️⃣ What each T invades — maxillary sinus: T1 mucosa · T2 bone erosion (hard palate, middle meatus) · T3 posterior wall, orbital floor/medial wall, ethmoid · T4a anterior orbit, cheek skin, pterygoid plates, ITF, cribriform, sphenoid/frontal · T4b orbital apex, dura, brain, middle cranial fossa, nasopharynx, clivus.
+4️⃣ Nasal cavity & ethmoid: T1 one subsite · T2 two subsites · T3 orbital wall, maxillary sinus, palate, cribriform · T4a anterior orbit, skin, minimal anterior cranial fossa · T4b apex, dura, brain. Same definitions in EPOS 2010, ICAR 2023 and ESMO 2024; MRI rules out orbital contents (T4a) better than walls (T3).
+5️⃣ The orbit: McCary, Iannetti, Neel and Turri-Zanoni grade invasion from bone to periorbita, fat, muscles/nerve and apex; in TNM the wall is T3, the contents T4a, the apex T4b.
+6️⃣ 2010: "moderately/very advanced" · 2017: extranodal extension in N, T0 removed · UICC 9th (2026): no change.
+
+👉 Next: the nasal vestibule & the rare ones.
+
+📄 Key sources: AJCC Cancer Staging Manual 5th–7th ed. · Lund, Rhinology Suppl 22 (2010) · Kuan, IFAR 2023 · Resteghini, ESMO Open 2024 · Lederman 1970 · Lydiatt 2017
+
+Personal scientific content. Not institutional communication from Azienda USL Umbria 1; the information and opinions expressed do not represent its views. This content does not replace a medical assessment.
+
+#ScienceInFocus #TNM #SinonasalCancer #ENT
