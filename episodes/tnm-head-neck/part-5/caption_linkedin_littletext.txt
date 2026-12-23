@@ -1,0 +1,33 @@
+The larynx: where staging is not about size
+Science in Focus · Head & Neck staging · Part 5/7
+
+1. There from the start. In 1953 the UICC's uniform TNM technique became the basis for the first classification proposals for two cancers: breast and larynx. In 1954 Denoix used spread outside the larynx as his example of local extension.
+2. Three floors: supraglottis, glottis, subglottis. At the front, the vocal cords meet at the anterior commissure.
+3. Glottic T follows site and movement, not centimetres: T1a one cord · T1b both cords · T2 supra/subglottic spread or impaired mobility · T3 fixed cord · T4a through the outer cortex of the thyroid cartilage, beyond the larynx · T4b prevertebral space, carotid encasement, mediastinum.
+4. 2002: T3 adds the paraglottic space and inner-cortex erosion of the thyroid cartilage; T4 split into T4a/T4b. 2010: T4a = through the outer cortex.
+5. 2017: T unchanged; clinically evident extranodal extension = N3b; no T0. 2025, UICC 9th edition: no change for the larynx.
+6. The open debate: the anterior commissure is a subsite, not a T criterion. Meta-analyses: about 12% lower 5-year local control in T1 \(Tulli 2020\) and 2.4 times the local recurrence after laser surgery \(Zhou 2021\); but overall survival is unchanged, and with IMRT or modern laser surgery the gap may close. A prognostic factor, not a T category.
+7. Imaging the cartilage: MRI sensitivity 88% vs CT 66%, with similar specificity \(Cho 2020\).
+
+Next: the oral cavity.
+Part 1 — Why stage Head & Neck cancer? https://www.linkedin.com/feed/update/urn:li:ugcPost:7534610549884612608
+Part 2A — Nose & sinuses https://www.linkedin.com/feed/update/urn:li:ugcPost:7534968848547106817
+Part 2B — Nasal vestibule & rare tumours https://www.linkedin.com/feed/update/urn:li:ugcPost:7536403149323100160
+Part 3 — Nasopharynx https://www.linkedin.com/feed/update/urn:li:ugcPost:7538197046328004609
+Part 4 — Oropharynx https://www.linkedin.com/feed/update/urn:li:ugcPost:7540740969906933760
+
+References
+– UICC. TNM History, Evolution and Milestones · Denoix P. 1954
+– AJCC Cancer Staging Manual, 5th \(1997\), 6th \(2002\), 7th \(2010\) ed.
+– Lydiatt WM, et al. CA Cancer J Clin 2017;67:122–37. PMID 28128848
+– Sauter C, et al. HNO 2026;74:673–7. doi:10.1007/s00106-026-01724-6
+– Tulli M, et al. Laryngoscope 2020;130:1932–40. PMID 31721216
+– Zhou J, et al. Am J Otolaryngol 2021;42:102787. PMID 33316724
+– Kahvecioglu A, et al. Head Neck 2025;47:2965–72. PMID 40511531
+– Vasudevan SS, et al. Laryngoscope 2025;135:1861–71. PMID 39797764
+– Cho SJ, et al. Eur Radiol 2020;30:3803–12. PMID 32152744
+– Barcan ID, et al. Cancers 2026;18:583. PMID 41749836
+
+Personal scientific content. Not institutional communication from Azienda USL Umbria 1; the information and opinions expressed do not represent its views. This content does not replace a medical assessment.
+
+\#ScienceInFocus \#TNM \#LaryngealCancer \#ENT
