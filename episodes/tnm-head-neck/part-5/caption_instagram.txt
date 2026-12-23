@@ -5,8 +5,8 @@ The larynx: where staging is not about size 🔬 Head & Neck staging · Part 5/7
 3️⃣ Glottic T follows site and movement, not centimetres: T1a one cord · T1b both cords · T2 supra/subglottic spread or impaired mobility · T3 fixed cord · T4a through the outer cortex of the thyroid cartilage, beyond the larynx · T4b prevertebral space, carotid encasement, mediastinum.
 4️⃣ 2002: T3 adds the paraglottic space and inner-cortex erosion of the thyroid cartilage; T4 split into T4a/T4b. 2010: T4a = through the outer cortex.
 5️⃣ 2017: T unchanged; clinically evident extranodal extension = N3b; no T0. 2025, UICC 9th edition: no change for the larynx.
-6️⃣ The open debate: the anterior commissure is a subsite, not a T criterion. Meta-analyses: about 12% lower 5-year local control in T1 (Tulli 2020) and 2.4 times the local recurrence after laser surgery (Zhou 2021); but overall survival is unchanged, and with IMRT or modern laser surgery the gap may close. A prognostic factor, not a T category.
-7️⃣ Imaging the cartilage: MRI sensitivity 88% vs CT 66%, with similar specificity (Cho 2020).
+6️⃣ The open debate: the anterior commissure is a subsite, not a T criterion. Meta-analyses: about 12% lower 5-year local control in T1 and 2.4 times the local recurrence after laser surgery; but overall survival is unchanged, and with IMRT or modern laser surgery the gap may close. A prognostic factor, not a T category.
+7️⃣ Imaging the cartilage: MRI sensitivity 88% vs CT 66%, similar specificity.
 
 👉 Next: the oral cavity.
 ▶️ Part 1 — Why stage Head & Neck cancer? https://www.instagram.com/reel/Dgh0KdFzbfc/
